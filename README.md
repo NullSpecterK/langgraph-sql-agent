@@ -1,7 +1,6 @@
 # AgentLang — Agente de Consultas SQL
 
-**Autor:** Kaiky Yoshio Ono Marins  
-**Categoria:** Python · Agentes de IA · SQL  
+**Categoria:** Python · Agentes de IA · SQL
 **Status:** Protótipo de estudo
 
 ## Visão geral
@@ -30,5 +29,3 @@ O exemplo referencia um arquivo local `locadora.db` com as tabelas `Cliente`, `F
 ## Material e segurança
 
 O código original está em [MATERIAL-ORIGINAL.txt](./MATERIAL-ORIGINAL.txt). A instrução do agente orienta o uso de consultas `SELECT`; revise e valide as consultas antes de conectar o protótipo a dados reais. Configure `NVIDIA_API_KEY` no ambiente local e não publique credenciais.
-
-© 2026 Kaiky Yoshio Ono Marins.
