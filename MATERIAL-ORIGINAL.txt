@@ -12,31 +12,25 @@ import os
 
 from dotenv import load_dotenv
 from langchain.tools import tool
-from langchain_community.utilities import SQLDatabase
+import demo_sql as db
 from langchain_openai import ChatOpenAI
 from langgraph.prebuilt import create_react_agent
 
 # Lendo a variavel local de ambiente (.env)
 load_dotenv()
 
-db = SQLDatabase.from_uri("sqlite:///locadora.db")
-
-schema = db.get_table_info(
-    table_names=[
-        "Cliente",
-        "Filme",
-        "ItemLocacao"
-    ]
-)
+schema = db.SCHEMA
 
 @tool
 def execute_sql(query: str) -> str:
     """
     Executa consultas SQL
     """
-    print("\nSQL: ")
-    print(query)
-    return db.run(query)
+    try:
+        return db.run(query)
+    except Exception:
+        return "Consulta recusada ou indisponível."
+
 
 llm = ChatOpenAI(
     base_url="https://integrate.api.nvidia.com/v1",

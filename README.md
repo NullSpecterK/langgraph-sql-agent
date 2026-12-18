@@ -24,7 +24,7 @@ Experimento de agente conversacional que recebe perguntas em linguagem natural e
 
 ## Banco de dados esperado
 
-O exemplo referencia um arquivo local `locadora.db` com as tabelas `Cliente`, `Filme` e `ItemLocacao`. Esse banco não está incluído neste repositório; é necessário disponibilizá-lo localmente antes de executar.
+Use Python 3.11+ e execute python demo_sql.py para consultar dados fictícios. Rode python -m unittest para os contratos. O estudo em TXT importa o mesmo módulo. Cada consulta usa SQLite em modo de leitura, com limite de 50 linhas, 8192 caracteres e interrupção por tempo.
 
 ## Material e segurança
 
