@@ -26,9 +26,11 @@ def execute_sql(query: str) -> str:
     """
     Executa consultas SQL
     """
-    print("\nSQL: ")
-    print(query)
-    return db.run(query)
+    try:
+        return db.run(query)
+    except Exception:
+        return "Consulta recusada ou indisponível."
+
 
 llm = ChatOpenAI(
     base_url="https://integrate.api.nvidia.com/v1",
